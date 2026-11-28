@@ -1,0 +1,14 @@
+cost_center_id,cost_center_name,function,department,owner_role
+CC0000,Product P&L (non-cost-center lines),Product P&L,Product P&L,FP&A Manager
+CC1001,Sales - Diabetes & Obesity,Commercial,Sales,Sales Director DO
+CC1002,Sales - Rare Disease,Commercial,Sales,Sales Director RD
+CC1003,Marketing - Diabetes & Obesity,Commercial,Marketing,Marketing Director DO
+CC1004,Marketing - Rare Disease & CV,Commercial,Marketing,Marketing Director RD
+CC1005,Medical Affairs,Medical,Medical Affairs,Medical Director
+CC1006,Clinical Development,R&D,Clinical,Head of Clinical
+CC1007,Quality & Regulatory,R&D,Regulatory,Head of Regulatory
+CC2001,Supply Chain & Logistics,Operations,Supply Chain,Head of Supply Chain
+CC3001,Finance & FP&A,G&A,Finance,Finance Director
+CC3002,HR & People,G&A,HR,HR Director
+CC3003,IT & Digital,G&A,IT,Head of IT
+CC3004,Legal & Compliance,G&A,Legal,Legal Counsel

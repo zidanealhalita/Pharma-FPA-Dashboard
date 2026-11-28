@@ -1,0 +1,16 @@
+gl_account,account_name,account_group,pl_section,display_order
+4000,Gross Sales,Revenue,Gross Sales,1
+4100,Sales Rebates & Discounts,Revenue Deductions,Rebates & Discounts,2
+5000,COGS - Materials,COGS,COGS,3
+5100,COGS - Manufacturing & Freight,COGS,COGS,4
+6000,Salaries & Wages,People Cost,Opex,5
+6050,Bonus & Benefits,People Cost,Opex,6
+6100,Marketing & Promotion,Commercial Spend,Opex,7
+6150,Medical Education & Congresses,Commercial Spend,Opex,8
+6200,Travel & Entertainment,Other Opex,Opex,9
+6250,Consultancy & Professional Fees,Operating Cost,Opex,10
+6300,IT & Software,Operating Cost,Opex,11
+6350,Rent & Facilities,Operating Cost,Opex,12
+6400,Depreciation,Operating Cost,Opex,13
+6500,Clinical Trials & R&D,R&D Spend,Opex,14
+6900,Other Operating Expenses,Other Opex,Opex,15

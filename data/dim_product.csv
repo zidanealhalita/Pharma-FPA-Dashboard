@@ -1,0 +1,9 @@
+product_id,brand,therapy_area,lifecycle,launch_date
+P01,Glucora,Diabetes Care,Mature,2012-03-01
+P02,Insuvia,Diabetes Care,Mature,2016-06-01
+P03,Slimara,Obesity Care,Growth,2024-04-01
+P04,Lumeo,Obesity Care,Launch,2026-03-01
+P05,Hemoprax,Rare Disease,Growth,2019-09-01
+P06,Growthel,Rare Disease,Mature,2018-01-01
+P07,Cardiva,Cardiovascular,Declining,2010-08-01
+P08,Lipotrol,Cardiovascular,Mature,2014-11-01
